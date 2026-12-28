@@ -1,5 +1,8 @@
 # 🚀 BTK Akademi - Go (Golang) Dili Kursu: Modern Mühendislik Yolculuğu
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Go Course Banner](./banner.png)
 
 [![Go CI](https://github.com/arch-yunus/btk_go/actions/workflows/go.yml/badge.svg)](https://github.com/arch-yunus/btk_go/actions/workflows/go.yml)
